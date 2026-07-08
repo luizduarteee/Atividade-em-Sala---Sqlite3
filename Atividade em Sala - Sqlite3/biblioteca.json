@@ -1,0 +1,122 @@
+[
+  {
+    "id": "L001",
+    "isbn": "978-65-89999-01-3",
+    "titulo": "A História da Fórmula 1",
+    "autor": "Christopher Hilton",
+    "genero": "Esporte/Motorsport",
+    "ano_lancamento": 2002,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "disponivel",
+    "localizacao": "Prateleira 1ab"
+  },
+  {
+    "id": "L002",
+    "isbn": "978-65-89999-02-0",
+    "titulo": "Senna: O Brasileiro que Conquistou o Mundo",
+    "autor": "Ernesto Rodrigues",
+    "genero": "Biografia",
+    "ano_lancamento": 2004,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "indisponivel",
+    "localizacao": "Prateleira 2ae"
+  },
+  {
+    "id": "L003",
+    "isbn": "978-65-89999-03-7",
+    "titulo": "Formula 1: The Official History",
+    "autor": "Maurice Hamilton",
+    "genero": "História do Esporte",
+    "ano_lancamento": 2021,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "disponivel",
+    "localizacao": "Prateleira 3bf"
+  },
+  {
+    "id": "L004",
+    "isbn": "978-65-89999-04-4",
+    "titulo": "Michael Schumacher: A Vida de um Campeão",
+    "autor": "James Allen",
+    "genero": "Biografia",
+    "ano_lancamento": 2007,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "disponivel",
+    "localizacao": "Prateleira 4cg"
+  },
+  {
+    "id": "L005",
+    "isbn": "978-65-89999-05-1",
+    "titulo": "F1 Mavericks: Os Rebeldes da Fórmula 1",
+    "autor": "Alan Henry",
+    "genero": "Esporte/Motorsport",
+    "ano_lancamento": 2016,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "indisponivel",
+    "localizacao": "Prateleira 5dh"
+  },
+  {
+    "id": "L006",
+    "isbn": "978-65-89999-06-8",
+    "titulo": "Lewis Hamilton: O Campeão",
+    "autor": "Frank Worrall",
+    "genero": "Biografia",
+    "ano_lancamento": 2019,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "disponivel",
+    "localizacao": "Prateleira 6ek"
+  },
+  {
+    "id": "L007",
+    "isbn": "978-65-89999-07-5",
+    "titulo": "Formula 1 Technology",
+    "autor": "Peter Wright",
+    "genero": "Engenharia Automotiva",
+    "ano_lancamento": 2001,
+    "plataforma": "Livro físico",
+    "classificacao": "Livre",
+    "status": "disponivel",
+    "localizacao": "Prateleira 7fj"
+  },
+  {
+    "id": "L008",
+    "isbn": "978-65-89999-08-2",
+    "titulo": "Niki Lauda: A Vida em Alta Velocidade",
+    "autor": "Maurice Hamilton",
+    "genero": "Biografia",
+    "ano_lancamento": 2019,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "disponivel",
+    "localizacao": "Prateleira 8gl"
+  },
+  {
+    "id": "L009",
+    "isbn": "978-65-89999-09-9",
+    "titulo": "Formula 1: Drive to Survive – Inside Story",
+    "autor": "Ben Hunt",
+    "genero": "Esporte/Documentário",
+    "ano_lancamento": 2023,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "indisponivel",
+    "localizacao": "Prateleira 9hm"
+  },
+  {
+    "id": "L010",
+    "isbn": "978-65-89999-10-5",
+    "titulo": "Grand Prix: A História das Corridas",
+    "autor": "Alan Henry",
+    "genero": "História do Esporte",
+    "ano_lancamento": 1999,
+    "plataforma": "Livro físico",
+    "classificacao": "Livre",
+    "status": "disponivel",
+    "localizacao": "Prateleira 10np"
+  }
+]

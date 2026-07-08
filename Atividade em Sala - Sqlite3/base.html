@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    {% block titulo %}{% endblock %}
+</head>
+<body>
+
+    <nav>
+        <a href="/">Biblioteca</a> |
+        <a href="/novo-livro">Adicionar livro</a> |
+        <a href="/sqlite">Biblioteca SQLite</a>
+    </nav>
+
+    <div class="container mt-4">
+        {% block conteudo %}{% endblock %}
+    </div>
+
+</body>
+</html>

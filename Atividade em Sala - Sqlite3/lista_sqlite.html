@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block titulo %}
+<title>Biblioteca SQLite</title>
+{% endblock %}
+
+{% block conteudo %}
+<h1>Biblioteca em SQLite</h1>
+
+{% if erro %}
+<div>{{ erro }}</div>
+{% endif %}
+
+<table>
+    <thead>
+        <tr>
+            <th>ISBN</th>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Status</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for livro in livros %}
+        <tr>
+            <td>{{ livro.isbn }}</td>
+            <td>{{ livro.titulo }}</td>
+            <td>{{ livro.autor }}</td>
+            <td>{{ livro.status }}</td>
+            <td>
+                <a href="{{ url_for('alterar_elemento', isbn=livro.isbn) }}">Alterar</a>
+                |
+                <form method="post" action="{{ url_for('excluir_livro_sqlite', isbn=livro.isbn) }}" style="display:inline;">
+                    <button type="submit" onclick="return confirm('Deseja realmente excluir este livro?')">Excluir</button>
+                </form>
+            </td>
+        </tr>
+        {% else %}
+        <tr>
+            <td colspan="5">Nenhum livro encontrado.</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

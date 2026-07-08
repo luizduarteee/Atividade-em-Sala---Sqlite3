@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+{% block titulo %}
+    <title>Livros F1 Carlos Henrique Pinheiro De Souza</title>
+{% endblock %}
+{% block conteudo %}
+    <h1>Minha Biblioteca</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>isbn</th>
+                <th>Título</th>
+                <th>Autor</th>
+                <th>Gênero</th>
+                <th>Ano Lançamento</th>
+                <th>Plataforma</th>
+                <th>Classificação</th>
+                <th>Status</th>
+                <th>Localização</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for livro in meuhtml %}
+                <tr>
+                    <td>{{ livro.isbn }}</td>
+                    <td>{{ livro.titulo }}</td>
+                    <td>{{ livro.autor }}</td>
+                    <td>{{ livro.genero }}</td>
+                    <td>{{ livro.ano_lancamento }}</td>
+                    <td>{{ livro.plataforma }}</td>
+                    <td>{{ livro.classificacao }}</td>
+                    {% if livro.status == 'indisponível' %}
+                        <td>{{ livro.status | upper }}</td>
+                    {% else %}
+                        <td>{{ livro.status | capitalize }}</td>
+                    {% endif %}
+                    <td>{{ livro.localizacao | replace('Prateleira', '') | trim }}</td>
+                        <td><a href="{{ url_for('editar_livro', isbn=livro.isbn) }}">Editar</a></td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}

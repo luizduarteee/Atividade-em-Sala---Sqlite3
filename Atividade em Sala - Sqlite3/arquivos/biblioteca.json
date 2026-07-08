@@ -1,0 +1,62 @@
+[
+    {
+        "id": "L001",
+        "isbn": "6526211",
+        "titulo": "a bala de",
+        "autor": "eugenio frolip",
+        "genero": "qualquee",
+        "ano_lancamento": 205,
+        "plataforma": "Brasil ganha7copa",
+        "classificacao": "L7",
+        "status": "disponivel",
+        "localizacao": "Bta"
+    },
+    {
+        "id": "L002",
+        "isbn": "9788535902779",
+        "titulo": "Dom Casmurro",
+        "autor": "Machado de Assis",
+        "genero": "Romance",
+        "ano_lancamento": 1899,
+        "plataforma": "Livro",
+        "classificacao": "Clássico",
+        "status": "disponivel",
+        "localizacao": "Prateleira A"
+    },
+    {
+        "id": "L003",
+        "isbn": "tet113",
+        "titulo": "123dasd",
+        "autor": "2q",
+        "genero": "ewDSX\\Z",
+        "ano_lancamento": 12314,
+        "plataforma": "\\12ESA",
+        "classificacao": "ASQWS12",
+        "status": "indisponivel",
+        "localizacao": "12ZX"
+    },
+    {
+        "id": "L004",
+        "isbn": "9788535902779",
+        "titulo": "Dom Casmurro",
+        "autor": "Machado",
+        "genero": "Romance",
+        "ano_lancamento": 1899,
+        "plataforma": "Livro",
+        "classificacao": "Clássico",
+        "status": "disponivel",
+        "localizacao": "Prateleira A"
+    },
+    {
+        "id": "L005",
+        "isbn": "CXAC",
+        "titulo": "XZCX",
+        "autor": "XZCXZ",
+        "genero": "123",
+        "ano_lancamento": 13,
+        "plataforma": "DSA",
+        "classificacao": "32WQSA",
+        "status": "disponivel",
+        "localizacao": "XZ\\"
+    }
+]

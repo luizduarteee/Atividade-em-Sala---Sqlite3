@@ -1,0 +1,61 @@
+﻿{% extends 'base.html' %}
+
+{% block titulo %}
+<title>Adicionar Livro</title>
+{% endblock %}
+
+{% block conteudo %}
+
+<h1 class="mb-4">Inserir novo livro</h1>
+
+{% if erro %}
+<div class="alert alert-danger">{{ erro }}</div>
+{% endif %}
+
+<form method="post" action="{{ url_for('novo_livro') }}">
+    <div>
+        <label for="isbn">ISBN</label><br>
+        <input id="isbn" name="isbn" value="{{ dados.isbn if dados else '' }}" required>
+    </div>
+    <div>
+        <label for="titulo">Título</label><br>
+        <input id="titulo" name="titulo" value="{{ dados.titulo if dados else '' }}" required>
+    </div>
+    <div>
+        <label for="autor">Autor</label><br>
+        <input id="autor" name="autor" value="{{ dados.autor if dados else '' }}">
+    </div>
+    <div>
+        <label for="genero">Gênero</label><br>
+        <input id="genero" name="genero" value="{{ dados.genero if dados else '' }}">
+    </div>
+    <div>
+        <label for="ano_lancamento">Ano de lançamento</label><br>
+        <input id="ano_lancamento" name="ano_lancamento" type="number" value="{{ dados.ano_lancamento if dados else '' }}">
+    </div>
+    <div>
+        <label for="plataforma">Plataforma</label><br>
+        <input id="plataforma" name="plataforma" value="{{ dados.plataforma if dados else '' }}">
+    </div>
+    <div>
+        <label for="classificacao">Classificação</label><br>
+        <input id="classificacao" name="classificacao" value="{{ dados.classificacao if dados else '' }}">
+    </div>
+    <div>
+        <label for="status">Status</label><br>
+        <select id="status" name="status">
+            <option value="disponivel" {% if dados and dados.status == 'disponivel' %}selected{% endif %}>Disponível</option>
+            <option value="indisponivel" {% if dados and dados.status == 'indisponivel' %}selected{% endif %}>Indisponível</option>
+        </select>
+    </div>
+    <div>
+        <label for="localizacao">Localização</label><br>
+        <input id="localizacao" name="localizacao" value="{{ dados.localizacao if dados else '' }}">
+    </div>
+    <div>
+        <button type="submit">Salvar livro</button>
+        <a href="{{ url_for('home') }}">Cancelar</a>
+    </div>
+</form>
+
+{% endblock %}
